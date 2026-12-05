@@ -1,6 +1,6 @@
 # Marcelo Souza Ramos
 
-**Financial Analytics | FP&A | Controlling | Data Analytics | Business Intelligence**
+**Financial Analytics | FP&A | Controlling | Data Analytics | Power BI | SQL | Python | Data Governance**
 
 [Português](README_PT.md)
 
