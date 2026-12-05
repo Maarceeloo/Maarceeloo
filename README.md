@@ -24,6 +24,10 @@ Real-world professional case: approximately 15% reduction in costs analyzed.
 
 Billing integration, receivables and financial monitoring with SQL, Python and Power BI.
 
+### [Data Science & Exploratory Data Analysis](https://github.com/Maarceeloo/Data_Science)
+
+Two historical learning projects from 2022: Airbnb in Chicago and COVID-19 worldwide and in Brazil. Exploratory analysis, data cleaning, descriptive statistics and visualization with Python, pandas, Matplotlib and Seaborn. Notebooks in English and Portuguese.
+
 ## Skills
 
 - SQL Server · Python · Power BI · DAX · Power Query · Excel
