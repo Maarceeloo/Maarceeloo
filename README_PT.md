@@ -24,6 +24,10 @@ Caso profissional real: redução de aproximadamente 15% nos custos analisados.
 
 Integração de faturamento, recebíveis e acompanhamento financeiro com SQL, Python e Power BI.
 
+### [Data Science & Exploratory Data Analysis](https://github.com/Maarceeloo/Data_Science)
+
+Dois estudos educacionais de 2022: Airbnb em Chicago e COVID-19 no mundo e no Brasil. Análise exploratória, tratamento de dados, estatística descritiva e visualização com Python, pandas, Matplotlib e Seaborn. Notebooks em português e inglês.
+
 ## Competências
 
 - SQL Server · Python · Power BI · DAX · Power Query · Excel
