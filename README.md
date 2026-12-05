@@ -1,30 +1,38 @@
-# Olá, eu sou Marcelo Souza Ramos 👋
+# Marcelo Souza Ramos
 
-Profissional com experiência em **Finanças, Controladoria e Análise de Dados**, combinando conhecimento de negócio e tecnologia para transformar dados financeiros e operacionais em informações para a tomada de decisão.
+**Financial Analytics | FP&A | Controlling | Data Analytics | Business Intelligence**
 
-Atuo com análise de indicadores, estruturação e padronização de dados, desenvolvimento de dashboards e análises voltadas à identificação de oportunidades, melhoria de processos e acompanhamento de resultados.
+[Português](README_PT.md)
 
-## 🛠️ Tecnologias e áreas
+Finance and data analytics professional with an Accounting degree and an MBA in Finance, Investments and Banking. I combine business expertise and technology to support decision-making and process improvement.
 
-- Power BI | Power Query | DAX
-- SQL
-- Excel
-- Análise de Dados e Business Intelligence
-- Data Quality e Data Governance
-- FP&A e Controladoria
-- Análise Financeira
+## Featured projects
 
-## 📊 Projeto em destaque
+### [Financial Analytics & FP&A](https://github.com/Maarceeloo/financial-analytics-fpa)
 
-### Análise Estratégica de Custos | Power BI
+Fictional food manufacturing case: P&L, budget vs. actuals, PVM, cash flow, aging, forecasting and strategic simulations.
 
-Projeto baseado em uma experiência profissional real, envolvendo estruturação e padronização de dados, análise de custos, identificação de oportunidades e acompanhamento dos resultados.
+**16 SQL tables · 70 automated validation tests · 7 interactive dashboard pages**
 
-**Resultado: redução de aproximadamente 15% nos custos analisados.**
+[![FP&A dashboard](https://raw.githubusercontent.com/Maarceeloo/financial-analytics-fpa/main/images/02_visao_executiva.png)](https://github.com/Maarceeloo/financial-analytics-fpa)
 
-➡️ [Ver projeto no GitHub](https://github.com/Maarceeloo/analise-estrategica-custos-power-bi)
+### [Strategic Cost Analysis](https://github.com/Maarceeloo/analise-estrategica-custos-power-bi)
 
----
+Real-world professional case: approximately 15% reduction in costs analyzed.
 
-📍 Brazil  
-💼 **Data Analytics | Power BI | SQL | Business Intelligence | FP&A | Controladoria**
+### [Healthcare Billing Analytics](https://github.com/Maarceeloo/analise-faturamento-medico)
+
+Billing integration, receivables and financial monitoring with SQL, Python and Power BI.
+
+## Skills
+
+- SQL Server · Python · Power BI · DAX · Power Query · Excel
+- FP&A · Controlling · Financial analysis · Cost and profitability analysis
+- Data Governance · Data Quality · Process automation
+
+## Education
+
+- Bachelor's degree in Accounting — UCS
+- MBA in Finance, Investments and Banking — PUCRS
+
+Brazil
