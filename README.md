@@ -8,25 +8,16 @@ Finance and data analytics professional with an Accounting degree and an MBA in 
 
 ## Featured projects
 
-### [Financial Analytics & FP&A](https://github.com/Maarceeloo/financial-analytics-fpa)
-
-Fictional food manufacturing case: P&L, budget vs. actuals, PVM, cash flow, aging, forecasting and strategic simulations.
-
-**16 SQL tables · 70 automated validation tests · 7 interactive dashboard pages**
-
-[![FP&A dashboard](https://raw.githubusercontent.com/Maarceeloo/financial-analytics-fpa/main/images/02_visao_executiva.png)](https://github.com/Maarceeloo/financial-analytics-fpa)
-
-### [Strategic Cost Analysis](https://github.com/Maarceeloo/analise-estrategica-custos-power-bi)
-
-Real-world professional case: approximately 15% reduction in costs analyzed.
-
-### [Healthcare Billing Analytics](https://github.com/Maarceeloo/analise-faturamento-medico)
-
-Billing integration, receivables and financial monitoring with SQL, Python and Power BI.
-
-### [Data Science & Exploratory Data Analysis](https://github.com/Maarceeloo/Data_Science)
-
-Two historical learning projects from 2022: Airbnb in Chicago and COVID-19 worldwide and in Brazil. Exploratory analysis, data cleaning, descriptive statistics and visualization with Python, pandas, Matplotlib and Seaborn. Notebooks in English and Portuguese.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Maarceeloo/financial-analytics-fpa"><img src="https://raw.githubusercontent.com/Maarceeloo/financial-analytics-fpa/main/images/02_visao_executiva.png" width="100%" alt="Financial Analytics & FP&A"></a><br><strong><a href="https://github.com/Maarceeloo/financial-analytics-fpa">Financial Analytics &amp; FP&A</a></strong><br><sub>SQL · Python · Power BI</sub><br>P&L, budgeting, cash flow and forecasting. 16 tables, 70 checks and 7 pages.<br><a href="https://github.com/Maarceeloo/financial-analytics-fpa">View project</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Maarceeloo/analise-estrategica-custos-power-bi"><img src="https://raw.githubusercontent.com/Maarceeloo/analise-estrategica-custos-power-bi/main/dashboard-visao-executiva.jpg" width="100%" alt="Strategic Cost Analysis"></a><br><strong><a href="https://github.com/Maarceeloo/analise-estrategica-custos-power-bi">Strategic Cost Analysis</a></strong><br><sub>Power BI · Controlling</sub><br>Professional case: approximately 15% reduction in costs analyzed.<br><a href="https://github.com/Maarceeloo/analise-estrategica-custos-power-bi">View project</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Maarceeloo/analise-faturamento-medico"><img src="https://raw.githubusercontent.com/Maarceeloo/analise-faturamento-medico/main/docs/Visao_Financeira_GitHub.jpg" width="100%" alt="Healthcare Billing Analytics"></a><br><strong><a href="https://github.com/Maarceeloo/analise-faturamento-medico">Healthcare Billing Analytics</a></strong><br><sub>SQL · Python · Power BI</sub><br>Billing integration, receivables and financial monitoring.<br><a href="https://github.com/Maarceeloo/analise-faturamento-medico">View project</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Maarceeloo/Data_Science"><img src="https://raw.githubusercontent.com/Maarceeloo/Data_Science/main/banner.png" width="100%" alt="Data Science & EDA"></a><br><strong><a href="https://github.com/Maarceeloo/Data_Science">Data Science &amp; EDA</a></strong><br><sub>Python · pandas · Seaborn</sub><br>Historical learning projects (2022): Airbnb and COVID-19, in two languages.<br><a href="https://github.com/Maarceeloo/Data_Science">View project</a></td>
+</tr>
+</table>
 
 ## Skills
 
